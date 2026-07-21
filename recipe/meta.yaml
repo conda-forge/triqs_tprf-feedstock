@@ -5,12 +5,16 @@ package:
   version: {{ version }}
 
 source:
-  url: https://github.com/TRIQS/tprf/archive/refs/tags/{{ version }}.tar.gz
+  url: https://github.com/TRIQS/tprf/releases/download/{{ version }}/tprf-{{ version }}.tar.gz
   sha256: 5bb55c38b2f4bf8e581052c69022bed0b0805ef1419c544420dee7a76d353c6f
 
 build:
   number: 0
   skip: true  # [win or py<30]
+  # Boost is header-only here; libboost-devel provides BoostConfig.cmake for
+  # find_package(Boost) under CMP0167, but its compiled-lib run_export is not needed.
+  ignore_run_exports:
+    - libboost
 
 requirements:
   build:
@@ -28,7 +32,7 @@ requirements:
     - setuptools  # [py>=312]
   host:
     - triqs {{ '.'.join(version.split('.')[:2]) }}
-    - libboost-headers
+    - libboost-devel
     - fftw
     - {{ mpi }}
     - libblas
