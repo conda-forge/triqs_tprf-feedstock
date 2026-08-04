@@ -1,4 +1,4 @@
-{% set version = "4.0.0" %}
+{% set version = "4.0.1" %}
 
 package:
   name: triqs_tprf
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/TRIQS/tprf/releases/download/{{ version }}/tprf-{{ version }}.tar.gz
-  sha256: 5bb55c38b2f4bf8e581052c69022bed0b0805ef1419c544420dee7a76d353c6f
+  sha256: ac3ed567e22446f95f3d14983f4e85faa9f8867dabdc8db62934e56a486c2ced
 
 build:
   number: 0
