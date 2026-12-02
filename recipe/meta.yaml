@@ -9,7 +9,7 @@ source:
   sha256: ac3ed567e22446f95f3d14983f4e85faa9f8867dabdc8db62934e56a486c2ced
 
 build:
-  number: 2
+  number: 3
   skip: true  # [win or py<30]
   # Boost is header-only here; libboost-devel provides BoostConfig.cmake for
   # find_package(Boost) under CMP0167, but its compiled-lib run_export is not needed.
@@ -41,11 +41,6 @@ requirements:
     - python
     - setuptools  # [py>=312]
   run:
-    - {{ pin_compatible("triqs", max_pin="x.x") }}
-    - fftw
-    - {{ mpi }}
-    - libblas
-    - liblapack
     - python
     - setuptools  # [py>=312]
 
