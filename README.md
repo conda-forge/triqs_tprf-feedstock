@@ -346,5 +346,6 @@ Feedstock Maintainers
 =====================
 
 * [@parcollet](https://github.com/parcollet/)
+* [@the-hampel](https://github.com/the-hampel/)
 * [@wentzell](https://github.com/wentzell/)
 
